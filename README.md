@@ -89,4 +89,4 @@ GEMINI_API_KEY=your_api_key
 
 ## Author
 
-Harshal Patil
+Harshal Patil"# Fitness-Application" 
